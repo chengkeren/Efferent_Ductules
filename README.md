@@ -1,3 +1,7 @@
-Title: Spatial Atlas Reveals the Cellular Landscape and Function of Mammalian Efferent Ductules
-Abstract:
+**Title:**
+
+Spatial Atlas Reveals the Cellular Landscape and Function of Mammalian Efferent Ductules
+
+**Abstract:**
+
 Efferent ducts (EDs) play fundamental roles in sperm transport, luminal fluid reabsorption and male fertility. Yet their cellular architecture, developmental circuitry and cross-species conservation have long remained elusive. In this work, we integrate single-cell RNA sequencing (scRNA-seq) and spatial transcriptomics to build a comparative transcriptomic atlas of EDs from humans, macaques and mice. We annotate diverse cell populations—including epithelial subtypes, macrophages and candidate stem cells—and define their spatial organization and evolutionary conservation. We identify widespread epithelial heterogeneity and reconstruct developmental trajectories underlying ED morphogenesis and ciliogenesis. Transcriptomic comparisons further distinguish the molecular profiles of ED cilia from oviduct cilia. We additionally report uncharacterized protein markers conserved in secretory epithelial cells of both mice and primates. Using an ED organoid model, we pinpoint core signaling pathways driving epithelial development and validate that Wnt and FGF1 signaling are strictly required for ED formation. In particular, PROM1 is found to be highly enriched in ED epithelial cells, and its genetic deletion in mice leads to severe defects in the motility of ED cilia. In summary, our work presents a high-resolution cellular and developmental atlas of EDs, and advances our mechanistic understanding of ED function in mammalian male reproduction.
